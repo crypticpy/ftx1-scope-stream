@@ -4,6 +4,12 @@
 
 Clean-room dual-CPU firmware patch for stock **MAIN V01.13** (Renesas RX65N) + **DISPLAY V01.10** (Renesas RZ/A1H Cortex-A9), with instruction-level emulators, strict SFL packaging verification, and a zero-dependency host monitor.
 
+### Live Demo (Real FTX-1 Field, 40m Band, 200 kHz Span Over Stock USB-C)
+
+![Live FTX-1 Field 3D phosphor wideband spectrum in Propulse](docs/demo-3d-phosphor.png)
+
+![Live FTX-1 Field 2D waterfall and spectrum in Propulse](docs/demo-2d-waterfall.png)
+
 > **Live Hardware Verified (2026-12-01, Yaesu FTX-1 Field):**
 > - Flashes and boots cleanly via Yaesu's native SD updater (`/FTX-1/`).
 > - **`WF2;` @ `115,200` bps on `CAT-2`:** **12.22 FPS**, `0` sequence gaps, `0` malformed frames, `0` garbage bytes.
