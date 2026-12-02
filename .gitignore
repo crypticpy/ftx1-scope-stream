@@ -1,0 +1,17 @@
+# Never commit Yaesu stock or patched firmware binaries
+firmware/
+patched/
+*.SFL
+*.sfl
+*.bin
+*.elf
+*.srec
+*.dat
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.venv/
+venv/
